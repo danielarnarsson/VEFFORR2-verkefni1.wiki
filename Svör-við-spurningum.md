@@ -1,9 +1,16 @@
 
 1. Hvað er Ubuntu Server? Útskýrðu með eigin orðum (50 orð). (0.5%)
 
+   Ubuntu server er tegund af Ubuntu sem er sérhannað fyrir netþjóna.  
+   Ólíkt Ubuntu Desktop hefur það lítið af svokölluðum desktop pökkum og  
+   hefur netþjóna pakka í staðin. Það inniheldur ekkert GUI by default  
+   heldur bara CLI.  
+  
 
 2. Apache eða Nginx vefþjónn (http server)? Hvað gera þeir? Hver er munurinn á þeim?
 (lágmark 50 orð). (0.5%)
+   Apache er mjög öflugt og hefur miklu meira stuðnings efni á netinu. Nginx er light-weight  
+   
 
 
 3. Eftirfarandi application servers (ásamt fleirum) er hægt að nota fyrir python á server. Berðu
