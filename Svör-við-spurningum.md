@@ -9,7 +9,8 @@
 
 2. Apache eða Nginx vefþjónn (http server)? Hvað gera þeir? Hver er munurinn á þeim?
 (lágmark 50 orð). (0.5%)
-   Apache er mjög öflugt og hefur miklu meira stuðnings efni á netinu. Nginx er light-weight  
+   Apache er mjög öflugt, hefur meiri stuðning og stærra community. Nginx er light-weight og er auðveldara
+   í uppsetningu.
    
 
 
