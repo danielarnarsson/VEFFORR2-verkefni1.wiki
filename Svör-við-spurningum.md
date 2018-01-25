@@ -23,10 +23,10 @@
 
 
    1. Common Gateway Interface (CGI)  
-      text  
+      CGI er interface sem segir vefþjóninum hvernig á að senda og ná í gögn frá application.
 
    2. mod_python  
-      text  
+        
 
    3. FastCgi and SCGI  
       text  
