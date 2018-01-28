@@ -24,17 +24,53 @@
 
    1. Common Gateway Interface (CGI)  
       CGI er interface sem segir vefþjóninum hvernig á að senda til og ná í gögn frá application.  
-      Kostir:
-        
+
+      Kostir:  
+      * virkar með mörg tungumál  
+      * Virkar með næstum öllum vef serverum
+      * einfalt í uppsetningu
+
+      Gallar:  
+      * Runnar nýjan python interpreter fyrir hvert einasta request sem er ekki gott ef þú ert með high-traffic síðu.  
 
    2. mod_python  
-        
+      mod_python er Apache HTTP server module sem bætir python við serverinn sjálfan þannig að þú getur breytt og bætt 
+      einhverju við Apache með python. Þú getur búið til WSGI application með wrappers.  
+
+      Kostir:  
+      * Þú getur breytt og bætt við Apache.  
+
+      Gallar:
+      * Úrelt
 
    3. FastCgi and SCGI  
-      text  
+      FastCgi og SCGI voru tilraunir til að bæta hraðan á CGI. SCGI er einfaldara í innleiðingu en FastCGI er hraðara.  
+
+      FastCGI:  
+
+      Kostir:  
+      * hratt  
+      * virkar með mörgum tungumálum
+      * meira support á netinu heldur en SCGI
+
+      Gallar:
+      * Flóknara en að nota mod_wsgi eða uWSGI fyrir python. 
+
+      SCGI:  
+
+      Kostir:  
+      * einfaldara í uppsetningu en FastCGI og CGI
+      * virkar með mörgum tungumálum  
+
+      Gallar:
+      * Ekki eins mikill stuðningur á netinu og FastCGI
+      * Ekki eins hratt og FastCGI
+      * Flóknara en að nota mod_wsgi eða uWSGI fyrir python. 
+      
 
    4. mod_wsgi  
-      text  
+      Mod_wsgi var búið til þess að einfalda gateway interface-ið fyrir python web applications á  
+      Apache web server.  
 
    5. Gunicorn  
       text  
