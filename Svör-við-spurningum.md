@@ -24,6 +24,7 @@
 
    1. Common Gateway Interface (CGI)  
       CGI er interface sem segir vefþjóninum hvernig á að senda til og ná í gögn frá application.  
+      Kostir:
         
 
    2. mod_python  
