@@ -71,29 +71,41 @@
 
 
    4. mod_wsgi  
-      Mod_wsgi var búið til þess að einfalda gateway interface-ið fyrir python web applications á Apache web server.  
+      Mod_wsgi var búið til þess að einfalda gateway interface-ið fyrir python web applications á Apache web server. 
+ 
       Kostir:  
       * Einfalt í uppsetningu fyrir python  
       * Hratt  
       * mikið notað  
+
       Gallar:  
-      * Minni stuðningur á netinu heldur en uWSGI og gunicorn  
       * Virkar bara fyrir Apache server  
       * Virkar bara fyrir python  
 
 
    5. Gunicorn  
-      Gunicorn er  WSGI http server. Hann virkar á bæði nginx og apache.  
+      Gunicorn er  WSGI http server sem er búinn til fyrir python. Hann virkar á bæði Nginx og Apache.  
+
       Kostir:  
-      * Einfalt í uppsetningu  
-      * Virkar á fyrir bæði nginx og apache  
-      * Hratt  
+      * Mjög einfalt í uppsetningu  
+      * Virkar fyrir Nginx og Apache.  
 
       Gallar:  
+      * Virkar bara fyrir python applications.  
       
 
    6. uWSGI  
-      text  
+      Er mjög actively developed Gateway Interface. Það virkar hálfpartinn fyrir nokkur tungumál en er langstöðugast   
+      fyrir python.  
+
+      Kostir:  
+      * Mjög stable fyrir python  
+      * Virkar vel með Nginx  
+      * Mjög actively developed  
+
+      Gallar:  
+      * Virkar ekki eins vel með öðrum http serverum en Nginx.  
+      * Virkar ekki vel með öðrum tungumálum en python.  
 
 4. Útskýrðu ferlið og tengsl milli Ubuntu, vefþjóni og application server útfrá request/respone
 frá biðlara (client) (lágmark 50 orð og skýringamynd) (0.5%)
