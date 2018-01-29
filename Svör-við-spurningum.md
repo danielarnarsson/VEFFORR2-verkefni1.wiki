@@ -2,7 +2,7 @@
 
    Ubuntu server er tegund af Ubuntu sem er sérhannað fyrir netþjóna.  
    Ólíkt Ubuntu Desktop hefur það lítið af svokölluðum desktop pökkum og  
-   hefur netþjóna pakka í staðin. Það inniheldur ekkert GUI by default  
+   hefur netþjóna pakka í staðin. Það inniheldur ekkert GUI by default,  
    heldur bara CLI.  
   
 
@@ -14,8 +14,7 @@
    að búa til "Web server" (vefþjónn á íslensku). "Web server" processar http requests fyrir síðurnar sem hann geymir 
    og sér svo um að senda rétta síðu til browsersins sem senti requestið. Server sem er bara með HTTP 
    web server software kallast "Static web server" og getur bara þjónað static content. Þú þarft að bæta við meiri 
-   hugbúnað, yfirleitt application server og database, til að þjóna dynamic content. Ég mun nota Nginx því það er meiri 
-   stuðningur á því á netinu fyrir Flask.  
+   hugbúnað, yfirleitt application server og database, til að þjóna dynamic content. Ég mun nota Nginx því það er hraðara.  
 
 
 3. Eftirfarandi application servers (ásamt fleirum) er hægt að nota fyrir python á server. Berðu
@@ -27,21 +26,24 @@
 
       Kostir:  
       * virkar með mörg tungumál  
-      * Virkar með næstum öllum vef serverum
-      * einfalt í uppsetningu
+      * Virkar með næstum öllum vef serverum  
+      * einfalt í uppsetningu  
 
       Gallar:  
       * Runnar nýjan python interpreter fyrir hvert einasta request sem er ekki gott ef þú ert með high-traffic síðu.  
 
    2. mod_python  
-      mod_python er Apache HTTP server module sem bætir python við serverinn sjálfan þannig að þú getur breytt og bætt 
+      mod_python er Apache HTTP server module sem bætir python við serverinn sjálfan þannig að þú getur breytt og bætt  
       einhverju við Apache með python. Þú getur búið til WSGI application með wrappers.  
 
       Kostir:  
       * Þú getur breytt og bætt við Apache.  
 
       Gallar:
-      * Úrelt
+      * Úrelt  
+      * Virkar bara á Apache  
+      * Flóknara í uppsetningu  
+      * Notar caching til að executa skrár sem þýðir að ef þú breytir einhverjum skrám þá þarftu að restarta serverinum.    
 
    3. FastCgi and SCGI  
       FastCgi og SCGI voru tilraunir til að bæta hraðan á CGI. SCGI er einfaldara í innleiðingu en FastCGI er hraðara.  
@@ -50,30 +52,45 @@
 
       Kostir:  
       * hratt  
-      * virkar með mörgum tungumálum
-      * meira support á netinu heldur en SCGI
+      * virkar með mörgum tungumálum  
+      * meira support á netinu heldur en SCGI  
 
       Gallar:
-      * Flóknara en að nota mod_wsgi eða uWSGI fyrir python. 
+      * Flóknara en að nota mod_wsgi eða uWSGI fyrir python.  
 
       SCGI:  
 
       Kostir:  
-      * einfaldara í uppsetningu en FastCGI og CGI
+      * einfaldara í uppsetningu en FastCGI og CGI  
       * virkar með mörgum tungumálum  
 
-      Gallar:
-      * Ekki eins mikill stuðningur á netinu og FastCGI
-      * Ekki eins hratt og FastCGI
-      * Flóknara en að nota mod_wsgi eða uWSGI fyrir python. 
-      
+      Gallar:  
+      * Ekki eins mikill stuðningur/community á netinu og FastCGI  
+      * Ekki eins hratt og FastCGI  
+      * Flóknara en að nota mod_wsgi eða uWSGI fyrir python.  
+
 
    4. mod_wsgi  
-      Mod_wsgi var búið til þess að einfalda gateway interface-ið fyrir python web applications á  
-      Apache web server.  
+      Mod_wsgi var búið til þess að einfalda gateway interface-ið fyrir python web applications á Apache web server.  
+      Kostir:  
+      * Einfalt í uppsetningu fyrir python  
+      * Hratt  
+      * mikið notað  
+      Gallar:  
+      * Minni stuðningur á netinu heldur en uWSGI og gunicorn  
+      * Virkar bara fyrir Apache server  
+      * Virkar bara fyrir python  
+
 
    5. Gunicorn  
-      text  
+      Gunicorn er  WSGI http server. Hann virkar á bæði nginx og apache.  
+      Kostir:  
+      * Einfalt í uppsetningu  
+      * Virkar á fyrir bæði nginx og apache  
+      * Hratt  
+
+      Gallar:  
+      
 
    6. uWSGI  
       text  
