@@ -110,15 +110,44 @@
 4. Útskýrðu ferlið og tengsl milli Ubuntu, vefþjóni og application server útfrá request/respone
 frá biðlara (client) (lágmark 50 orð og skýringamynd) (0.5%)
 
+
 5. Hvað er pip og tilgangur þess? (0.5%)
+pip er svokallað "Package management system" og er notað í gegnum cmd/terminal. Það er notað til að niðurhala python pökkum.
 
 6. Hver er helsti munurinn á http 1.1 og http 2.0 (0.5%)
+HTTP 2.0 beiðnir eru í binary í staðin fyrir texta og það getur sinnt öllum requests sem eru send á server í einu (í staðin fyrir t.d. bara 1 eða nokkur í einu sem gat verið vandamál, sérstaklega með stór requests þar sem þau gátu stoppað önnur request).
+
+
 
 7. Hvað er SSH og SSH key. Hvenær er heppilegt að nota SSH key? (0.5%)
 
+
 8. Hvað er ,,two-factor authentication" Komdu með dæmi og kosti og galla. (0.5%)
+Two factor authentication er þegar notandi þarf að gefa upp tvær mismunandi öryggiss-upplýsingar til að fá aðgang að einhverju.
+
+Dæmi:
+Notandi virkir two-factor authentication fyrir accountið "Raggi123" á ákveðinni vefsíðu.
+Hann skrifar rétt notendanafn og lykilorð fyrir "Raggi123" á vefsíðunni (authentication 1).
+Svo tekur vefsíðan hann á aðra síðu sem segir að hann þarf að slá inn öryggiskóða til komast inn á accountið "Raggi123".
+Svo fær hann sent sms í símann sinn sem er inniheldur öryggisskóðann. Hann slær inn öryggiskóðann á vefsíðunni og kemst inn á "raggi123" (authentication 2).
+
+Kostir:
+* Meira öryggi
+
+Gallar:
+* Meira vesen
 
 9. Hvað er IPv6, skiptir það einhverju máli? kostir og gallar. (0.5%)
+IPv6, eða Internet Protocol Version 6, er nýjasta gerðin af IP tölum. IPv4 tölur eru 32 bita á meðan IPv6 eru 128 bita sem þýðir að það eru margfalt fleiri ip tölur fyrir IPv6. Við þurfum IPv6 því heimurinn er að renna úr IPv4 tölum.
+
+Kostir:
+* Miklu Fleiri IP tölur
+* Öruggara
+
+Gallar:
+* Flóknari ip tölur
+
+
 
 10. Settu upp flask á Ubuntu 16.04 á Digital Ocean. Skrifaðu nafnið þitt með python, html og css
 í rauðum lit. (5%)
