@@ -164,3 +164,5 @@ frá biðlara (client) (lágmark 50 orð og skýringamynd) (0.5%)
 
 10. Settu upp flask á Ubuntu 16.04 á Digital Ocean. Skrifaðu nafnið þitt með python, html og css
 í rauðum lit. (5%)
+
+   http://138.68.172.49/  
