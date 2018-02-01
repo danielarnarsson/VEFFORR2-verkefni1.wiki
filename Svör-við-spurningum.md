@@ -9,11 +9,11 @@
 2. Apache eða Nginx vefþjónn (http server)? Hvað gera þeir? Hver er munurinn á þeim?
 (lágmark 50 orð). (0.5%)
 
-   Apache er mjög öflugt, hefur almennt séð meiri stuðning og stærra community. Nginx er light-weight og er auðveldara í 
-   uppsetningu. Apache og Nginx eru svokölluð "HTTP web server software". Það er hugbúnaður sem fer á servera/tölvur til 
-   að búa til "Web server" (vefþjónn á íslensku). "Web server" processar http requests fyrir síðurnar sem hann geymir 
-   og sér svo um að senda rétta síðu til browsersins sem senti requestið. Server sem er bara með HTTP 
-   web server software kallast "Static web server" og getur bara þjónað static content. Þú þarft að bæta við meiri 
+   Apache er mjög öflugt, hefur almennt séð meiri stuðning og stærra community. Nginx er light-weight og er auðveldara í  
+   uppsetningu. Apache og Nginx eru svokölluð "HTTP web server software". Það er hugbúnaður sem fer á servera/tölvur til  
+   að búa til "Web server" (vefþjónn á íslensku). "Web server" processar http requests fyrir síðurnar sem hann geymir  
+   og sér svo um að senda rétta síðu til browsersins sem senti requestið. Server sem er bara með HTTP  
+   web server software kallast "Static web server" og getur bara þjónað static content. Þú þarft að bæta við meiri  
    hugbúnað, yfirleitt application server og database, til að þjóna dynamic content. Ég mun nota Nginx því það er hraðara.  
 
 
@@ -130,8 +130,8 @@ frá biðlara (client) (lágmark 50 orð og skýringamynd) (0.5%)
 
    SSH, eða Secure Socket Shell, er protocol til að komast inn á tölvur remotely.  
    SSH Key er hálfgert lykilorð en það er aldrei sent í gegnum network þegar þú loggar þig inn vegna þess að key-ið er  
-   staðfest locally. Það þýðir að jafnvel þótt að einhver væri að "hlusta" á networkið sem lykilorðið fer í gegnum, þá mun   
-   hann ekki geta séð hvað SSH key-ið er. Það er mjög hentugt þegar þú vilt komast á remote tölvu frá einhverri   
+   staðfest locally. Það þýðir að jafnvel þótt að einhver væri að "hlusta" á networkið sem lykilorðið fer í gegnum, þá mun  
+   hann ekki geta séð hvað SSH key-ið er. Það er mjög hentugt þegar þú vilt komast á remote tölvu frá einhverri  
    tölvu/network sem þú treystir ekki.  
 
 8. Hvað er ,,two-factor authentication" Komdu með dæmi og kosti og galla. (0.5%)
