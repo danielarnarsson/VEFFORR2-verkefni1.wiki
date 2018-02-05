@@ -9,12 +9,15 @@
 2. Apache eða Nginx vefþjónn (http server)? Hvað gera þeir? Hver er munurinn á þeim?
 (lágmark 50 orð). (0.5%)
 
-   Apache er mjög öflugt, hefur almennt séð meiri stuðning og stærra community. Nginx er light-weight og er auðveldara í  
-   uppsetningu. Apache og Nginx eru svokölluð "HTTP web server software". Það er hugbúnaður sem fer á servera/tölvur til  
-   að búa til "Web server" (vefþjónn á íslensku). "Web server" processar http requests fyrir síðurnar sem hann geymir  
-   og sér svo um að senda rétta síðu til browsersins sem senti requestið. Server sem er bara með HTTP  
-   web server software kallast "Static web server" og getur bara þjónað static content. Þú þarft að bæta við meiri  
-   hugbúnað, yfirleitt application server og database, til að þjóna dynamic content. Ég mun nota Nginx því það er hraðara.  
+   Apache er mjög öflugt, hefur almennt séð meiri stuðning og stærra community.  
+   Nginx er light-weight og er auðveldara í uppsetningu. Apache og Nginx eru  
+   svokölluð "HTTP web server software". Það er hugbúnaður sem fer á servera/tölvur  
+   til að búa til "Web server" (vefþjónn á íslensku). "Web server" processar http  
+   requests fyrir síðurnar sem hann geymir og sér svo um að senda rétta síðu til  
+   browsersins sem senti requestið. Server sem er bara með HTTP web server software  
+   kallast "Static web server" og getur bara þjónað static content. Þú þarft að bæta  
+   við meiri hugbúnað, yfirleitt application server og database, til að þjóna dynamic  
+   content. Ég mun nota Nginx því það er hraðara.  
 
 
 3. Eftirfarandi application servers (ásamt fleirum) er hægt að nota fyrir python á server. Berðu
